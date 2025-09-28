@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Random Quiz App</title>
+   <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="quiz-container">
+        <div class="quiz-header">
+            <h1 class="quiz-title">🧠 Quiz Master</h1>
+        </div>
+
+        <div class="progress-bar">
+            <div class="progress-fill" id="progressFill"></div>
+        </div>
+
+        <div class="quiz-info">
+            <span>Question <span id="currentQuestion">1</span> of <span id="totalQuestions">10</span></span>
+            <span>Score: <span id="currentScore">0</span></span>
+            <span>⏱️ <span id="timer">30</span>s</span>
+        </div>
+
+        <div id="quizScreen">
+            <div class="question-container">
+                <div class="category-badge" id="categoryBadge">Science</div>
+                <div class="question" id="questionText">Loading question...</div>
+                <div class="options" id="optionsContainer">
+                    <!-- Options will be populated by JavaScript -->
+                </div>
+            </div>
+
+            <div class="quiz-controls">
+                <button class="btn btn-secondary" id="skipBtn">Skip Question</button>
+                <button class="btn btn-primary" id="nextBtn" disabled>Next Question</button>
+            </div>
+        </div>
+
+        <div class="result-screen" id="resultScreen">
+            <h2>🎉 Quiz Complete!</h2>
+            <div class="result-score" id="finalScore">0/10</div>
+            <div class="result-message" id="resultMessage">Great job!</div>
+            <div class="score-breakdown" id="scoreBreakdown">
+                <strong>Correct: <span id="correctCount">0</span></strong><br>
+                <strong>Incorrect: <span id="incorrectCount">0</span></strong><br>
+                <strong>Skipped: <span id="skippedCount">0</span></strong>
+            </div>
+            <button class="btn btn-primary" id="restartBtn">Play Again</button>
+        </div>
+    </div>
+
+   <script src="script.js"></script>
+</body>
+</html>
